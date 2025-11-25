@@ -1,0 +1,233 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #e0f7fa, #80deea);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  color: #333;
+}
+
+.animated-banner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+  animation: fadeIn 1s ease forwards;
+}
+
+.animated-banner img {
+  width: 100%;
+  max-width: 300px;
+  min-width: 200px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  object-fit: contain;
+  background-color: #ffffff;
+  padding: 6px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+.ad-banner,
+.content {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 40px 50px;
+  transition: transform 0.3s ease;
+}
+
+.ad-banner:hover,
+.content:hover {
+  transform: translateY(-5px);
+}
+
+.ad-banner img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1s ease forwards;
+}
+
+.ad-banner-txt {
+  background-color: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  width: 90%;
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 40px 50px;
+  line-height: 1.8;
+  color: #444;
+  font-size: 1.05rem;
+  text-align: justify;
+  animation: fadeInUp 1s ease forwards;
+  transition: transform 0.3s ease;
+}
+
+.ad-banner-txt:hover {
+  transform: translateY(-5px);
+}
+
+.ad-banner-txt p {
+  margin: 0;
+  color: #333;
+  font-weight: 400;
+}
+
+.main-text {
+  font-weight: 600;
+  font-size: 2rem;
+  margin: 30px 0 15px;
+  position: relative;
+  color: #007bff;
+  letter-spacing: 0.03em;
+  animation: fadeInUp 1s ease forwards;
+}
+
+.main-text::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: linear-gradient(90deg, #007bff 0%, #00c6ff 100%);
+  margin: 12px auto 0;
+  border-radius: 3px;
+}
+
+.cta-button {
+  background: linear-gradient(90deg, #007bff, #00c6ff);
+  color: white;
+  border: none;
+  padding: 14px 38px;
+  font-size: 1.15rem;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 8px 20px rgba(0, 198, 255, 0.45);
+  transition: all 0.3s ease;
+  margin-bottom: 25px;
+  letter-spacing: 0.05em;
+  animation: fadeInUp 1.2s ease forwards;
+}
+
+.cta-button:hover {
+  background: linear-gradient(90deg, #0056b3, #0091ca);
+  box-shadow: 0 12px 30px rgba(0, 145, 202, 0.6);
+  transform: scale(1.05);
+}
+
+.cta-description {
+  font-size: 1rem;
+  color: #444;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  line-height: 1.5;
+  animation: fadeInUp 1.3s ease forwards;
+}
+
+.sub-text {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 40px;
+  animation: fadeInUp 1.4s ease forwards;
+}
+
+
+.image-row {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  animation: fadeIn 1.6s ease forwards;
+}
+
+.image-container {
+  flex: 1 1 320px;
+  max-width: 380px;
+  background: #f0f9ff;
+  padding: 25px 25px 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0, 198, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.image-container:hover {
+  transform: translateY(-10px) scale(1.06);
+  box-shadow: 0 16px 45px rgba(0, 198, 255, 0.35);
+}
+
+.image-container img {
+  width: 100%;
+  height: 260px;
+  border-radius: 14px;
+  object-fit: cover;
+  border: 2px solid #00c6ff;
+  box-shadow: 0 8px 20px rgba(0, 198, 255, 0.25);
+  margin-bottom: 16px;
+  transition: box-shadow 0.3s ease;
+}
+
+.image-container:hover img {
+  box-shadow: 0 12px 30px rgba(0, 198, 255, 0.5);
+}
+
+.image-caption {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #007bff;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+
+.image-description {
+  font-size: 1.05rem;
+  color: #444;
+  line-height: 1.7;
+  text-align: justify;
+  padding: 0 15px;
+  animation: fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn {
+  0% {opacity: 0;}
+  100% {opacity: 1;}
+}
+
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .image-row {
+    gap: 20px;
+  }
+  .image-container {
+    max-width: 100%;
+  }
+}
